@@ -13,7 +13,7 @@ RUN set -x && \
     apt-get install -y curl ca-certificates libatomic1 gradle && \
     apt-get install -y language-pack-ja && \
     update-locale LANG=ja_JP.UTF-8 LANGUAGE=”ja_JP:ja” && \
-    curl -fsSL https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz -o /tmp/node.tar.gz && \
+    curl -fsSL https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz -o /tmp/node.tar.gz && \
     echo "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0  /tmp/node.tar.gz" | sha256sum -c - && \
     tar -xzf /tmp/node.tar.gz -C /usr/local --strip-components=1 && \
     rm -f /tmp/node.tar.gz && \
